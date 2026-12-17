@@ -1,0 +1,24 @@
+name: githubaction
+on:
+  workflow_dispatch: 
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: code clone
+        run: echo "Code Clone"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: code build
+        run: echo "Code Build"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: code test
+        run: echo "Code test"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: code deploy  
+        run: echo "Code Deploy"
